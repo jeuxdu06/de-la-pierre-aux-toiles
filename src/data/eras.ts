@@ -1,3 +1,13 @@
+import eraAntiquityImg from '../assets/images/era_antiquity_1797483655361.jpg';
+import eraGalacticImg from '../assets/images/era_galactic_1797484279409.jpg';
+import eraIndustrialImg from '../assets/images/era_industrial_1797484024638.jpg';
+import eraInterstellarImg from '../assets/images/era_interstellar_1797484279317.jpg';
+import eraMiddleAgesImg from '../assets/images/era_middle_ages_1797484023792.jpg';
+import eraModernImg from '../assets/images/era_modern_1797484278650.jpg';
+import eraNeolithicImg from '../assets/images/era_neolithic_1797483654860.jpg';
+import eraRenaissanceImg from '../assets/images/era_renaissance_1797484023802.jpg';
+import eraSpaceImg from '../assets/images/era_space_1797484278955.jpg';
+import eraStoneAgeImg from '../assets/images/era_stone_age_1797483655573.jpg';
 import { EraDefinition, EraId } from './types';
 
 export const ERAS: Record<EraId, EraDefinition> = {
@@ -14,7 +24,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Foyer sacré, huttes en peaux et atelier de silex',
       'Premières étincelles de savoir tribal',
     ],
-    imagePath: '/src/assets/images/era_stone_age_1797483655573.jpg',
+    imagePath: eraStoneAgeImg,
     fallbackGradient: 'linear-gradient(135deg, #1b1e23 0%, #3a231b 100%)',
   },
   neolithic: {
@@ -30,7 +40,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Greniers sur pilotis et carrières de pierre',
       'Sanctuaires mégalithiques et essor démographique',
     ],
-    imagePath: '/src/assets/images/era_neolithic_1797483654860.jpg',
+    imagePath: eraNeolithicImg,
     fallbackGradient: 'linear-gradient(135deg, #1c1f1b 0%, #443118 100%)',
   },
   antiquity: {
@@ -46,7 +56,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Fonderies, aqueducs, bibliothèques et Agora',
       'Fondeurs de bronze et rayonnement des Cités-États',
     ],
-    imagePath: '/src/assets/images/era_antiquity_1797483655361.jpg',
+    imagePath: eraAntiquityImg,
     fallbackGradient: 'linear-gradient(135deg, #1d1b17 0%, #4f3b16 100%)',
   },
   middle_ages: {
@@ -62,7 +72,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Moulins, forges médiévales, marchés, guildes et châteaux forts',
       'Nouveaux métiers : Forgeron et Marchand',
     ],
-    imagePath: '/src/assets/images/era_middle_ages_1797484023792.jpg',
+    imagePath: eraMiddleAgesImg,
     fallbackGradient: 'linear-gradient(135deg, #191e28 0%, #26395c 100%)',
   },
   renaissance: {
@@ -78,7 +88,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Bonus d’académie sur les savants et imprimeurs',
       'Nouveau métier : Imprimeur',
     ],
-    imagePath: '/src/assets/images/era_renaissance_1797484023802.jpg',
+    imagePath: eraRenaissanceImg,
     fallbackGradient: 'linear-gradient(135deg, #22181c 0%, #59222d 100%)',
   },
   industrial: {
@@ -94,7 +104,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Mines de charbon, centrales à vapeur, usines et gares ferroviaires',
       'Nouveau métier : Ingénieur',
     ],
-    imagePath: '/src/assets/images/era_industrial_1797484024638.jpg',
+    imagePath: eraIndustrialImg,
     fallbackGradient: 'linear-gradient(135deg, #1a1d21 0%, #593118 100%)',
   },
   modern: {
@@ -110,7 +120,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Puits de pétrole, centrales électriques, Data Centers et usines automatisées',
       'Nouveaux métiers : Technicien et Informaticien',
     ],
-    imagePath: '/src/assets/images/era_modern_1797484278650.jpg',
+    imagePath: eraModernImg,
     fallbackGradient: 'linear-gradient(135deg, #0d131f 0%, #15364d 100%)',
   },
   space: {
@@ -126,7 +136,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Bases de lancement, réseaux satellites, stations orbitales et colonies lunaires',
       'Nouveau métier : Astronaute',
     ],
-    imagePath: '/src/assets/images/era_space_1797484278955.jpg',
+    imagePath: eraSpaceImg,
     fallbackGradient: 'linear-gradient(135deg, #080a0f 0%, #162b4d 100%)',
   },
   interstellar: {
@@ -142,7 +152,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Réacteurs à fusion, IA de gestion, chantiers spatiaux et extracteurs d’antimatière',
       'Nouveau métier : Spécialiste IA',
     ],
-    imagePath: '/src/assets/images/era_interstellar_1797484279317.jpg',
+    imagePath: eraInterstellarImg,
     fallbackGradient: 'linear-gradient(135deg, #100b1a 0%, #3d1859 100%)',
   },
   galactic: {
@@ -158,7 +168,7 @@ export const ERAS: Record<EraId, EraDefinition> = {
       'Mégastructure finale : Sphère de Dyson (10 paliers jusqu’à 100 %)',
       'Victoire cosmique & déblocage du Prestige (Éclats d’Étoiles)',
     ],
-    imagePath: '/src/assets/images/era_galactic_1797484279409.jpg',
+    imagePath: eraGalacticImg,
     fallbackGradient: 'linear-gradient(135deg, #09080c 0%, #4d350b 100%)',
   },
 };
