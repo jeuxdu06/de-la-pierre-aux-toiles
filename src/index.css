@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Ère 1 : Âge de pierre — Ardoise sombre & Terre cuite chaude */
+  --bg-canvas: #131518;
+  --bg-surface: #1b1e23;
+  --bg-elevated: #23272e;
+  --border-hairline: rgba(235, 224, 212, 0.09);
+  --border-strong: rgba(235, 224, 212, 0.18);
+  --text-primary: #f2ede7;
+  --text-secondary: #b4aba0;
+  --text-muted: #7f776e;
+  --accent-primary: #d96b43;
+  --accent-primary-hover: #e57c55;
+  --accent-secondary: #e09f3e;
+  --accent-glow: rgba(217, 107, 67, 0.16);
+}
+
+[data-era="neolithic"] {
+  /* Ère 2 : Néolithique — Charbon terreux & Ambre doré */
+  --bg-canvas: #141614;
+  --bg-surface: #1c1f1b;
+  --bg-elevated: #242922;
+  --border-hairline: rgba(236, 226, 204, 0.1);
+  --border-strong: rgba(236, 226, 204, 0.2);
+  --accent-primary: #e09132;
+  --accent-primary-hover: #ec9f42;
+  --accent-secondary: #c9643b;
+  --accent-glow: rgba(224, 145, 50, 0.16);
+}
+
+[data-era="antiquity"] {
+  /* Ère 3 : Antiquité — Basalte profond & Bronze / Or antique */
+  --bg-canvas: #141311;
+  --bg-surface: #1d1b17;
+  --bg-elevated: #27241e;
+  --border-hairline: rgba(230, 184, 92, 0.14);
+  --border-strong: rgba(230, 184, 92, 0.28);
+  --text-primary: #f5f0e4;
+  --text-secondary: #c2b69e;
+  --text-muted: #8a7f6a;
+  --accent-primary: #cfa042;
+  --accent-primary-hover: #dfb254;
+  --accent-secondary: #b86b35;
+  --accent-glow: rgba(207, 160, 66, 0.18);
+}
+
+[data-era="middle_ages"] {
+  /* Ère 4 : Moyen Âge — Gris pierre / Bleu royal / Accents argent */
+  --bg-canvas: #12151c;
+  --bg-surface: #191e28;
+  --bg-elevated: #222836;
+  --border-hairline: rgba(196, 210, 232, 0.12);
+  --border-strong: rgba(196, 210, 232, 0.24);
+  --text-primary: #eef2f8;
+  --text-secondary: #b2bfd4;
+  --text-muted: #7a88a0;
+  --accent-primary: #4e7bd4;
+  --accent-primary-hover: #628de0;
+  --accent-secondary: #cbd5e1;
+  --accent-glow: rgba(78, 123, 212, 0.18);
+}
+
+[data-era="renaissance"] {
+  /* Ère 5 : Renaissance — Parchemin sombre / Bordeaux / Accents or */
+  --bg-canvas: #171214;
+  --bg-surface: #22181c;
+  --bg-elevated: #2d1f25;
+  --border-hairline: rgba(226, 188, 128, 0.14);
+  --border-strong: rgba(226, 188, 128, 0.28);
+  --text-primary: #f6efe4;
+  --text-secondary: #ccbba8;
+  --text-muted: #927e6c;
+  --accent-primary: #a8384b;
+  --accent-primary-hover: #be465a;
+  --accent-secondary: #e2b44c;
+  --accent-glow: rgba(168, 56, 75, 0.2);
+}
+
+[data-era="industrial"] {
+  /* Ère 6 : Révolution industrielle — Acier / Cuivre / Orange fournaise */
+  --bg-canvas: #121416;
+  --bg-surface: #1a1d21;
+  --bg-elevated: #24272c;
+  --border-hairline: rgba(214, 138, 86, 0.15);
+  --border-strong: rgba(214, 138, 86, 0.3);
+  --text-primary: #f2eee9;
+  --text-secondary: #b8b0a8;
+  --text-muted: #7e7872;
+  --accent-primary: #e86b2c;
+  --accent-primary-hover: #f57c3d;
+  --accent-secondary: #c98650;
+  --accent-glow: rgba(232, 107, 44, 0.2);
+}
+
+[data-era="modern"] {
+  /* Ère 7 : Ère moderne — Bleu nuit / Gris métallique / Cyan électrique */
+  --bg-canvas: #0d131f;
+  --bg-surface: #141c2d;
+  --bg-elevated: #1c273d;
+  --border-hairline: rgba(56, 189, 248, 0.14);
+  --border-strong: rgba(56, 189, 248, 0.28);
+  --text-primary: #edf4fc;
+  --text-secondary: #a8bed6;
+  --text-muted: #6e85a0;
+  --accent-primary: #22d3ee;
+  --accent-primary-hover: #4ae0f7;
+  --accent-secondary: #7dd3fc;
+  --accent-glow: rgba(34, 211, 238, 0.18);
+}
+
+[data-era="space"] {
+  /* Ère 8 : Ère spatiale — Noir profond / Blanc stellaire / Bleu néon */
+  --bg-canvas: #080a0f;
+  --bg-surface: #10141f;
+  --bg-elevated: #181e2e;
+  --border-hairline: rgba(148, 187, 255, 0.14);
+  --border-strong: rgba(148, 187, 255, 0.3);
+  --text-primary: #f8fafc;
+  --text-secondary: #b8c6db;
+  --text-muted: #76859e;
+  --accent-primary: #4f8cff;
+  --accent-primary-hover: #6da1ff;
+  --accent-secondary: #e2e8f0;
+  --accent-glow: rgba(79, 140, 255, 0.22);
+}
+
+[data-era="interstellar"] {
+  /* Ère 9 : Ère interstellaire — Violet cosmique / Indigo / Accents magenta */
+  --bg-canvas: #100b1a;
+  --bg-surface: #181129;
+  --bg-elevated: #231a3a;
+  --border-hairline: rgba(217, 70, 239, 0.16);
+  --border-strong: rgba(217, 70, 239, 0.32);
+  --text-primary: #f5effc;
+  --text-secondary: #c5b6e2;
+  --text-muted: #8675a8;
+  --accent-primary: #e046e8;
+  --accent-primary-hover: #ed67f4;
+  --accent-secondary: #a5b4fc;
+  --accent-glow: rgba(224, 70, 232, 0.22);
+}
+
+[data-era="galactic"] {
+  /* Ère 10 : Empire galactique — Noir obsidienne / Nébuleuse sombre / Or solaire */
+  --bg-canvas: #09080c;
+  --bg-surface: #131118;
+  --bg-elevated: #1c1824;
+  --border-hairline: rgba(251, 191, 36, 0.16);
+  --border-strong: rgba(251, 191, 36, 0.34);
+  --text-primary: #fbf6e8;
+  --text-secondary: #d4c49c;
+  --text-muted: #8f8060;
+  --accent-primary: #f5b324;
+  --accent-primary-hover: #ffc442;
+  --accent-secondary: #fde68a;
+  --accent-glow: rgba(245, 179, 36, 0.22);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  margin: 0;
+  transition: background-color 450ms ease, color 300ms ease;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
